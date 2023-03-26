@@ -1,10 +1,15 @@
 ## 목차
-1. 새줄 문자 LF vs CRLF
-    - 버전 관리와 새줄 문자 통일의 필요성
-    - .gitattribute 파일 설정
-2. .editorconfig 파일 설정
-3. IntelliJ Checkstyle 적용
-4. IntelliJ Formatter 적용
+1. [새줄 문자 LF vs CRLF](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#1-%EC%83%88%EC%A4%84-%EB%AC%B8%EC%9E%90-lf-vs-crfl)
+    - [버전 관리와 새줄 문자 통일의 필요성](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC%EC%99%80-%EC%83%88%EC%A4%84-%EB%AC%B8%EC%9E%90-%ED%86%B5%EC%9D%BC%EC%9D%98-%ED%95%84%EC%9A%94%EC%84%B1)
+    - [.gitattribute 파일 설정](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#gitattribute-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EC%A0%95)
+2. [.editorconfig 파일 설정](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#2-editorconfig-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EC%A0%95)
+3. [IntelliJ Checkstyle 적용](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+    - [규칙 파일 추가](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+    - [플러그인 설치](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+    - [CheckStyle Scan](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+    - [빌드 테스트](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+4. [IntelliJ Formatter 적용](https://github.com/TimerTiTi/backend/wiki/Java-Code-Convention-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0#3-intellij-checkstyle-%EC%A0%81%EC%9A%A9)
+
 
 ## 1. 새줄 문자 LF vs CRFL
 > Unix 형식의 새줄 문자(newline)인 LF(Line Feed, 0x0A)을 사용한다. <br>
