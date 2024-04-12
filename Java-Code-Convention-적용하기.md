@@ -41,7 +41,7 @@ OS에 따라 새줄 문자가 바뀌는 경우, 수정 내역이 없는 파일�
 ```
 위 파일을 프로젝트 최상단에 추가한다.
 
-## 2. .editorconfig 파일 설정
+## 2. .editorconfig 파일 설정 (현재 미적용)
 > [EditorConfig](https://editorconfig.org/)
 
 editorconfig는 여러 개발자가 하나의 프로젝트에서 작업할 때, 동일한 코드 스타일을 유지할 수 있게 도와준다.<br>
@@ -66,7 +66,7 @@ indent_size = 2
 ```
 이 파일을 프로젝트 최상단에 추가한다.
 
-## 3. IntelliJ Checkstyle 적용
+## 3. IntelliJ Checkstyle 적용 (현재 미적용)
 Checkstyle은 코드 컨벤션을 검사하는 도구이다.<br>
 Maven 혹은 Gradle 등의 빌드 도구를 활용하여 컨벤션을 위배한 파일이 존재하면 빌드를 실패하게 만들 수 있다.<br>
 IDE를 사용해서 간편하게 XML 파일을 주입하는 방식으로 사용할 수도 있다.<br>
